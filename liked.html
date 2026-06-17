@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Liked Videos</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Liked Videos</h1>
+        <nav>
+            <a href="history.html">History</a>
+            <a href="index.html">Search</a>
+            <a href="liked.html">Liked Videos</a>
+            <a href="playlist.html">Playlist</a>
+            <a href="account.html">Local Accounts</a>
+        </nav>
+    </header>
+    <div class="line"></div>
+
+    <main class="container">
+        <section class="card">
+            <div id="status" class="muted"></div>
+        </section>
+        <div id="results"></div>
+    </main>
+
+    <template id="likedTemplate">
+        <div class="result">
+            <a href="" target="_blank" onclick="addHistory();" rel="noopener noreferrer">
+                <img class="thumb" src="" alt="thumb" />
+            </a>
+            <div class="meta">
+                <h3 class="title"></h3>
+                <p class="desc muted"></p>
+                <div class="row">
+                    <button class="likeButton removeButton" onclick="removeFromLiked(this);">Unlike</button>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <script src="liked.js"></script>
+</body>
+
+</html>

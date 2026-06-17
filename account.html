@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Local Accounts</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Local Accounts</h1>
+        <nav>
+            <a href="history.html">History</a>
+            <a href="index.html">Search</a>
+            <a href="liked.html">Liked Videos</a>
+            <a href="playlist.html">Playlist</a>
+            <a href="account.html">Local Accounts</a>
+        </nav>
+    </header>
+    <div class="line"></div>
+
+    <main class="container">
+        <section class="card">
+            <h2>Create Account</h2>
+            <form id="createForm">
+                <input id="newUsername" placeholder="Username" required />
+                <input id="newApiKey" placeholder="API Key" required />
+                <input id="newPassword" type="password" placeholder="Password" required />
+                <div class="row"><button>Create</button></div>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <input id="loginUser" placeholder="Username or API Key" required />
+                <input id="loginPass" type="password" placeholder="Password" required />
+                <div class="row"><button>Login</button></div>
+            </form>
+            <div id="loginStatus" class="muted"></div>
+        </section>
+
+        <section class="card">
+            <h2>Users</h2>
+            <div id="usersList" class="results"></div>
+        </section>
+
+        <section class="card">
+            <h2>Current Session</h2>
+            <div id="currentUser" class="muted">Not logged in</div>
+            <div class="row"><button id="logout" style="display:none">Logout</button></div>
+        </section>
+    </main>
+
+    <script src="account.js"></script>
+</body>
+
+</html>
